@@ -1,0 +1,45 @@
+{
+  "name": "obsidian",
+  "version": "1.0.0",
+  "description": "LLM-powered Obsidian note-taking system with PARA methodology",
+  "author": "Claude",
+  "commands": [
+    {
+      "name": "daily",
+      "description": "Create or open today's daily note with template",
+      "prompt": "prompts/daily.md"
+    },
+    {
+      "name": "slack",
+      "description": "Convert Slack thread to structured work log",
+      "prompt": "prompts/slack.md"
+    },
+    {
+      "name": "meeting",
+      "description": "Convert meeting transcript to structured notes and tasks",
+      "prompt": "prompts/meeting.md"
+    },
+    {
+      "name": "status",
+      "description": "Generate weekly/daily status report from recent notes",
+      "prompt": "prompts/status.md"
+    },
+    {
+      "name": "project",
+      "description": "Create or update project note with template",
+      "prompt": "prompts/project.md"
+    }
+  ],
+  "configuration": {
+    "vault_path": {
+      "type": "string",
+      "description": "Path to your Obsidian vault",
+      "default": "~/Documents/Obsidian"
+    },
+    "use_para": {
+      "type": "boolean",
+      "description": "Use PARA folder structure (10-Daily, 20-Projects, etc.)",
+      "default": true
+    }
+  }
+}
